@@ -1,0 +1,192 @@
+{
+  "descripcion": "Which states and marker genes define tumor-associated macrophages in breast cancer according to single-cell RNA-seq, and do they fit the classical M1/M2 polarization model?",
+  "papers": [
+    {
+      "paper": "Jiang 2025",
+      "estado": "listo",
+      "oraciones": 259,
+      "grobid_s": 68.31,
+      "analisis_s": 69.26,
+      "proyecto_s": 59.59,
+      "llamadas_tev1": 76,
+      "tokens_tev1": 16988
+    },
+    {
+      "paper": "Liang 2025",
+      "estado": "listo",
+      "oraciones": 230,
+      "grobid_s": 17.6,
+      "analisis_s": 17.79,
+      "proyecto_s": 47.8,
+      "llamadas_tev1": 66,
+      "tokens_tev1": 14745
+    },
+    {
+      "paper": "Qi 2025",
+      "estado": "listo",
+      "oraciones": 306,
+      "grobid_s": 41.4,
+      "analisis_s": 42.05,
+      "proyecto_s": 84.41,
+      "llamadas_tev1": 99,
+      "tokens_tev1": 25512
+    },
+    {
+      "paper": "Wang 2024",
+      "estado": "listo",
+      "oraciones": 255,
+      "grobid_s": 20.87,
+      "analisis_s": 23.13,
+      "proyecto_s": 61.89,
+      "llamadas_tev1": 81,
+      "tokens_tev1": 20305
+    },
+    {
+      "paper": "Wang 2025",
+      "estado": "listo",
+      "oraciones": 348,
+      "grobid_s": 38.53,
+      "analisis_s": 39.58,
+      "proyecto_s": 54.69,
+      "llamadas_tev1": 84,
+      "tokens_tev1": 20173
+    },
+    {
+      "paper": "Liu 2024",
+      "estado": "listo",
+      "oraciones": 239,
+      "grobid_s": 83.98,
+      "analisis_s": 85.95,
+      "proyecto_s": 54.46,
+      "llamadas_tev1": 88,
+      "tokens_tev1": 21328
+    },
+    {
+      "paper": "Liu 2024",
+      "estado": "listo",
+      "oraciones": 148,
+      "grobid_s": 43.74,
+      "analisis_s": 44.82,
+      "proyecto_s": 23.86,
+      "llamadas_tev1": 42,
+      "tokens_tev1": 9417
+    },
+    {
+      "paper": "Zhang 2024",
+      "estado": "listo",
+      "oraciones": 273,
+      "grobid_s": 77.57,
+      "analisis_s": 78.41,
+      "proyecto_s": 52.89,
+      "llamadas_tev1": 73,
+      "tokens_tev1": 17329
+    },
+    {
+      "paper": "Xiong 2025",
+      "estado": "listo",
+      "oraciones": 270,
+      "grobid_s": 48.46,
+      "analisis_s": 50.11,
+      "proyecto_s": 57.79,
+      "llamadas_tev1": 86,
+      "tokens_tev1": 20591
+    },
+    {
+      "paper": "Zhao 2024",
+      "estado": "listo",
+      "oraciones": 248,
+      "grobid_s": 46.58,
+      "analisis_s": 46.69,
+      "proyecto_s": 60.56,
+      "llamadas_tev1": 90,
+      "tokens_tev1": 21038
+    },
+    {
+      "paper": "Shen 2023",
+      "estado": "listo",
+      "oraciones": 141,
+      "grobid_s": 45.08,
+      "analisis_s": 45.98,
+      "proyecto_s": 94.8,
+      "llamadas_tev1": 94,
+      "tokens_tev1": 24225
+    },
+    {
+      "paper": "Xu 2024",
+      "estado": "listo",
+      "oraciones": 255,
+      "grobid_s": 61.89,
+      "analisis_s": 62.95,
+      "proyecto_s": 43.59,
+      "llamadas_tev1": 59,
+      "tokens_tev1": 13457
+    },
+    {
+      "paper": "Li 2024",
+      "estado": "listo",
+      "oraciones": 385,
+      "grobid_s": 93.77,
+      "analisis_s": 94.41,
+      "proyecto_s": 70.58,
+      "llamadas_tev1": 88,
+      "tokens_tev1": 22475
+    },
+    {
+      "paper": "Yofe 2025",
+      "estado": "listo",
+      "oraciones": 370,
+      "grobid_s": 27.09,
+      "analisis_s": 29.44,
+      "proyecto_s": 45.11,
+      "llamadas_tev1": 65,
+      "tokens_tev1": 15996
+    },
+    {
+      "paper": "Ihle 2024",
+      "estado": "listo",
+      "oraciones": 394,
+      "grobid_s": 63.41,
+      "analisis_s": 63.75,
+      "proyecto_s": 48.36,
+      "llamadas_tev1": 86,
+      "tokens_tev1": 20364
+    }
+  ],
+  "operacion": {
+    "papers": 15,
+    "tasa_errores": 0.0,
+    "segundos_por_paper_p50": 107.9,
+    "segundos_por_paper_p95": 148.0,
+    "grobid_s_p50": 46.6,
+    "grobid_s_p95": 86.9,
+    "agentes_s_p50": 54.7,
+    "agentes_s_p95": 87.5,
+    "llamadas_tev1_por_paper_p50": 84.0,
+    "tokens_tev1_por_paper_p50": 20305.0
+  },
+  "fidelidad": {
+    "citas": 172,
+    "textuales_en_el_paper": 1.0
+  },
+  "trazabilidad": {
+    "propias_con_seccion": 0.976,
+    "ajenas": 46,
+    "ajenas_con_referencia": 1.0,
+    "ajenas_con_doi": 0.826,
+    "ajenas_con_revista": 1.0
+  },
+  "agentes": {
+    "candidatas": 2921,
+    "relevantes": 172,
+    "propias": 126,
+    "ajenas": 46,
+    "redundantes": 4,
+    "comparaciones": 290,
+    "coincidencias": 78,
+    "contradicciones": 17,
+    "reformulaciones": 10,
+    "pedidos_evidencia": 31,
+    "decisiones_revisadas": 15,
+    "mensajes": 103
+  }
+}

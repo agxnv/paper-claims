@@ -1,0 +1,34 @@
+[project]
+name = "paper-claims"
+version = "0.1.0"
+description = "Proyectos con summary de citas textuales de papers científicos (API FastAPI + GUI Streamlit)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "python-multipart>=0.0.9",
+    "streamlit>=1.40",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "pyyaml>=6",
+    "pymupdf>=1.24",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=3.0",
+    "numpy>=1.26",
+]
+
+[project.scripts]
+paper-claims-api = "paper_claims.api:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+eval = ["matplotlib>=3.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# PyMuPDF (bindings SWIG) emite estos avisos al importarse; no son de este proyecto
+filterwarnings = ["ignore:builtin type .* has no __module__ attribute:DeprecationWarning"]

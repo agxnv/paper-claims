@@ -1,0 +1,36 @@
+{
+  "papers_sinteticos": 30,
+  "abstracts_de_relleno": 25,
+  "variantes": {
+    "relleno parecido, pregunta": {
+      "oraciones_por_paper": 271,
+      "gold_pasa_reglas": 0.733,
+      "tasa_reformulacion": 0.067,
+      "recall_sin_reformular": 0.567,
+      "recall_con_reformulacion": 0.567,
+      "seleccionadas_por_paper_sin": 8.3,
+      "seleccionadas_por_paper_con": 8.4,
+      "llamadas_tev1": 634
+    },
+    "relleno parecido, título": {
+      "oraciones_por_paper": 272,
+      "gold_pasa_reglas": 0.733,
+      "tasa_reformulacion": 0.0,
+      "recall_sin_reformular": 0.7,
+      "recall_con_reformulacion": 0.7,
+      "seleccionadas_por_paper_sin": 13.3,
+      "seleccionadas_por_paper_con": 13.3,
+      "llamadas_tev1": 591
+    },
+    "relleno al azar, pregunta": {
+      "oraciones_por_paper": 276,
+      "gold_pasa_reglas": 0.733,
+      "tasa_reformulacion": 0.167,
+      "recall_sin_reformular": 0.6,
+      "recall_con_reformulacion": 0.6,
+      "seleccionadas_por_paper_sin": 6.4,
+      "seleccionadas_por_paper_con": 6.6,
+      "llamadas_tev1": 721
+    }
+  }
+}

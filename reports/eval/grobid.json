@@ -1,0 +1,247 @@
+{
+  "papers": [
+    {
+      "paper": "PMC11705773",
+      "oraciones_xml": 524,
+      "oraciones_grobid": 479,
+      "cobertura_grobid": 0.786,
+      "cobertura_respaldo": 0.441,
+      "grobid_s": 34.5
+    },
+    {
+      "paper": "PMC11653714",
+      "oraciones_xml": 298,
+      "oraciones_grobid": 364,
+      "cobertura_grobid": 0.869,
+      "cobertura_respaldo": 0.926,
+      "grobid_s": 47.0
+    },
+    {
+      "paper": "PMC11157917",
+      "oraciones_xml": 162,
+      "oraciones_grobid": 142,
+      "cobertura_grobid": 0.87,
+      "cobertura_respaldo": 0.852,
+      "grobid_s": 27.4
+    },
+    {
+      "paper": "PMC11513719",
+      "oraciones_xml": 219,
+      "oraciones_grobid": 197,
+      "cobertura_grobid": 0.858,
+      "cobertura_respaldo": 0.849,
+      "grobid_s": 19.3
+    },
+    {
+      "paper": "PMC11673884",
+      "oraciones_xml": 152,
+      "oraciones_grobid": 179,
+      "cobertura_grobid": 0.974,
+      "cobertura_respaldo": 0.993,
+      "grobid_s": 10.3
+    },
+    {
+      "paper": "PMC11282761",
+      "oraciones_xml": 235,
+      "oraciones_grobid": 216,
+      "cobertura_grobid": 0.894,
+      "cobertura_respaldo": 0.902,
+      "grobid_s": 14.3
+    },
+    {
+      "paper": "PMC11695933",
+      "oraciones_xml": 443,
+      "oraciones_grobid": 389,
+      "cobertura_grobid": 0.619,
+      "cobertura_respaldo": 0.632,
+      "grobid_s": 20.2
+    },
+    {
+      "paper": "PMC11186099",
+      "oraciones_xml": 371,
+      "oraciones_grobid": 378,
+      "cobertura_grobid": 0.803,
+      "cobertura_respaldo": 0.973,
+      "grobid_s": 21.3
+    },
+    {
+      "paper": "PMC11252408",
+      "oraciones_xml": 316,
+      "oraciones_grobid": 326,
+      "cobertura_grobid": 0.807,
+      "cobertura_respaldo": 0.753,
+      "grobid_s": 46.9
+    },
+    {
+      "paper": "PMC11252841",
+      "oraciones_xml": 110,
+      "oraciones_grobid": 110,
+      "cobertura_grobid": 0.918,
+      "cobertura_respaldo": 0.891,
+      "grobid_s": 26.4
+    },
+    {
+      "paper": "PMC12352456",
+      "oraciones_xml": 133,
+      "oraciones_grobid": 214,
+      "cobertura_grobid": 0.985,
+      "cobertura_respaldo": 0.97,
+      "grobid_s": 30.5
+    },
+    {
+      "paper": "PMC11213249",
+      "oraciones_xml": 231,
+      "oraciones_grobid": 204,
+      "cobertura_grobid": 0.844,
+      "cobertura_respaldo": 0.952,
+      "grobid_s": 18.9
+    }
+  ],
+  "cobertura": {
+    "GROBID": 0.852,
+    "Respaldo (PyMuPDF)": 0.845
+  },
+  "citas": {
+    "n_oraciones": 2612,
+    "con_cita": 470,
+    "GROBID": {
+      "precision": 0.964,
+      "recall": 0.923,
+      "f1": 0.943,
+      "support": 470
+    },
+    "Respaldo (regex)": {
+      "precision": 0.993,
+      "recall": 0.621,
+      "f1": 0.764,
+      "support": 470
+    }
+  },
+  "secciones": {
+    "n_oraciones": 2529,
+    "Título de GROBID": {
+      "accuracy": 0.304,
+      "macro_f1": 0.551,
+      "per_class": {
+        "intro": {
+          "precision": 0.937,
+          "recall": 0.825,
+          "f1": 0.877,
+          "support": 217
+        },
+        "methods": {
+          "precision": 0.738,
+          "recall": 0.125,
+          "f1": 0.214,
+          "support": 720
+        },
+        "results": {
+          "precision": 0.832,
+          "recall": 0.137,
+          "f1": 0.235,
+          "support": 1194
+        },
+        "discussion": {
+          "precision": 0.911,
+          "recall": 0.847,
+          "f1": 0.878,
+          "support": 398
+        }
+      },
+      "labels": [
+        "intro",
+        "methods",
+        "results",
+        "discussion"
+      ],
+      "confusion": [
+        [
+          179,
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          90,
+          33,
+          0
+        ],
+        [
+          0,
+          32,
+          163,
+          33
+        ],
+        [
+          0,
+          0,
+          0,
+          337
+        ]
+      ]
+    },
+    "Heredada de la sección principal": {
+      "accuracy": 0.871,
+      "macro_f1": 0.86,
+      "per_class": {
+        "intro": {
+          "precision": 0.702,
+          "recall": 0.825,
+          "f1": 0.758,
+          "support": 217
+        },
+        "methods": {
+          "precision": 0.861,
+          "recall": 0.781,
+          "f1": 0.819,
+          "support": 720
+        },
+        "results": {
+          "precision": 0.928,
+          "recall": 0.891,
+          "f1": 0.909,
+          "support": 1194
+        },
+        "discussion": {
+          "precision": 0.911,
+          "recall": 1.0,
+          "f1": 0.953,
+          "support": 398
+        }
+      },
+      "labels": [
+        "intro",
+        "methods",
+        "results",
+        "discussion"
+      ],
+      "confusion": [
+        [
+          179,
+          0,
+          0,
+          0
+        ],
+        [
+          76,
+          562,
+          82,
+          0
+        ],
+        [
+          0,
+          91,
+          1064,
+          39
+        ],
+        [
+          0,
+          0,
+          0,
+          398
+        ]
+      ]
+    }
+  }
+}

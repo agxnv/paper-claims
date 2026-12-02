@@ -1,0 +1,430 @@
+{
+  "pares": 450,
+  "config": {
+    "min_p": 0.5,
+    "dialogue_zone": [
+      0.6,
+      0.7
+    ]
+  },
+  "fuente": "ManConCorpus (postura YS/NO sobre la pregunta de la revisión)",
+  "Tev1 0.8B": {
+    "crudo": {
+      "accuracy": 0.378,
+      "macro_f1": 0.25,
+      "per_class": {
+        "coincide": {
+          "precision": 0.87,
+          "recall": 0.133,
+          "f1": 0.231,
+          "support": 150
+        },
+        "contradice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 150
+        },
+        "no_relacionadas": {
+          "precision": 0.351,
+          "recall": 1.0,
+          "f1": 0.52,
+          "support": 150
+        }
+      },
+      "labels": [
+        "coincide",
+        "contradice",
+        "no_relacionadas"
+      ],
+      "confusion": [
+        [
+          20,
+          0,
+          130
+        ],
+        [
+          3,
+          0,
+          147
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    },
+    "con_min_p": {
+      "accuracy": 0.378,
+      "macro_f1": 0.25,
+      "per_class": {
+        "coincide": {
+          "precision": 0.87,
+          "recall": 0.133,
+          "f1": 0.231,
+          "support": 150
+        },
+        "contradice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 150
+        },
+        "no_relacionadas": {
+          "precision": 0.351,
+          "recall": 1.0,
+          "f1": 0.52,
+          "support": 150
+        }
+      },
+      "labels": [
+        "coincide",
+        "contradice",
+        "no_relacionadas"
+      ],
+      "confusion": [
+        [
+          20,
+          0,
+          130
+        ],
+        [
+          3,
+          0,
+          147
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    }
+  },
+  "Cascada": {
+    "crudo": {
+      "accuracy": 0.438,
+      "macro_f1": 0.358,
+      "per_class": {
+        "coincide": {
+          "precision": 0.939,
+          "recall": 0.207,
+          "f1": 0.339,
+          "support": 150
+        },
+        "contradice": {
+          "precision": 0.842,
+          "recall": 0.107,
+          "f1": 0.189,
+          "support": 150
+        },
+        "no_relacionadas": {
+          "precision": 0.377,
+          "recall": 1.0,
+          "f1": 0.547,
+          "support": 150
+        }
+      },
+      "labels": [
+        "coincide",
+        "contradice",
+        "no_relacionadas"
+      ],
+      "confusion": [
+        [
+          31,
+          3,
+          116
+        ],
+        [
+          2,
+          16,
+          132
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    },
+    "con_min_p": {
+      "accuracy": 0.433,
+      "macro_f1": 0.351,
+      "per_class": {
+        "coincide": {
+          "precision": 0.938,
+          "recall": 0.2,
+          "f1": 0.33,
+          "support": 150
+        },
+        "contradice": {
+          "precision": 0.833,
+          "recall": 0.1,
+          "f1": 0.179,
+          "support": 150
+        },
+        "no_relacionadas": {
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.545,
+          "support": 150
+        }
+      },
+      "labels": [
+        "coincide",
+        "contradice",
+        "no_relacionadas"
+      ],
+      "confusion": [
+        [
+          30,
+          3,
+          117
+        ],
+        [
+          2,
+          15,
+          133
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    }
+  },
+  "Tev1 4B": {
+    "crudo": {
+      "accuracy": 0.684,
+      "macro_f1": 0.678,
+      "per_class": {
+        "coincide": {
+          "precision": 0.895,
+          "recall": 0.453,
+          "f1": 0.602,
+          "support": 150
+        },
+        "contradice": {
+          "precision": 0.928,
+          "recall": 0.6,
+          "f1": 0.729,
+          "support": 150
+        },
+        "no_relacionadas": {
+          "precision": 0.542,
+          "recall": 1.0,
+          "f1": 0.703,
+          "support": 150
+        }
+      },
+      "labels": [
+        "coincide",
+        "contradice",
+        "no_relacionadas"
+      ],
+      "confusion": [
+        [
+          68,
+          7,
+          75
+        ],
+        [
+          8,
+          90,
+          52
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    },
+    "con_min_p": {
+      "accuracy": 0.667,
+      "macro_f1": 0.658,
+      "per_class": {
+        "coincide": {
+          "precision": 0.9,
+          "recall": 0.42,
+          "f1": 0.573,
+          "support": 150
+        },
+        "contradice": {
+          "precision": 0.935,
+          "recall": 0.58,
+          "f1": 0.716,
+          "support": 150
+        },
+        "no_relacionadas": {
+          "precision": 0.523,
+          "recall": 1.0,
+          "f1": 0.686,
+          "support": 150
+        }
+      },
+      "labels": [
+        "coincide",
+        "contradice",
+        "no_relacionadas"
+      ],
+      "confusion": [
+        [
+          63,
+          6,
+          81
+        ],
+        [
+          7,
+          87,
+          56
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    }
+  },
+  "Tev1 4B + diálogo": {
+    "crudo": {
+      "accuracy": 0.678,
+      "macro_f1": 0.67,
+      "per_class": {
+        "coincide": {
+          "precision": 0.903,
+          "recall": 0.433,
+          "f1": 0.586,
+          "support": 150
+        },
+        "contradice": {
+          "precision": 0.928,
+          "recall": 0.6,
+          "f1": 0.729,
+          "support": 150
+        },
+        "no_relacionadas": {
+          "precision": 0.534,
+          "recall": 1.0,
+          "f1": 0.696,
+          "support": 150
+        }
+      },
+      "labels": [
+        "coincide",
+        "contradice",
+        "no_relacionadas"
+      ],
+      "confusion": [
+        [
+          65,
+          7,
+          78
+        ],
+        [
+          7,
+          90,
+          53
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    },
+    "con_min_p": {
+      "accuracy": 0.66,
+      "macro_f1": 0.651,
+      "per_class": {
+        "coincide": {
+          "precision": 0.909,
+          "recall": 0.4,
+          "f1": 0.556,
+          "support": 150
+        },
+        "contradice": {
+          "precision": 0.935,
+          "recall": 0.58,
+          "f1": 0.716,
+          "support": 150
+        },
+        "no_relacionadas": {
+          "precision": 0.515,
+          "recall": 1.0,
+          "f1": 0.68,
+          "support": 150
+        }
+      },
+      "labels": [
+        "coincide",
+        "contradice",
+        "no_relacionadas"
+      ],
+      "confusion": [
+        [
+          60,
+          6,
+          84
+        ],
+        [
+          6,
+          87,
+          57
+        ],
+        [
+          0,
+          0,
+          150
+        ]
+      ]
+    }
+  },
+  "dialogo": {
+    "pedidos_evidencia": 15,
+    "decisiones_revisadas": 5,
+    "revisiones_que_corrigen": 1,
+    "revisiones_que_empeoran": 4
+  },
+  "ajuste": {
+    "sin_dialogo": {
+      "min_p": 0.4,
+      "zona": null,
+      "macro_f1_ajuste": 0.66,
+      "macro_f1_prueba": 0.688,
+      "pedidos_evidencia_prueba": 0
+    },
+    "dialogo_siempre": {
+      "min_p": 0.4,
+      "zona": [
+        0,
+        1.01
+      ],
+      "macro_f1_ajuste": 0.604,
+      "macro_f1_prueba": 0.668,
+      "pedidos_evidencia_prueba": 85
+    },
+    "mejor_dialogo": {
+      "min_p": 0.4,
+      "zona": [
+        0.6,
+        0.7
+      ],
+      "macro_f1_ajuste": 0.644,
+      "macro_f1_prueba": 0.688,
+      "pedidos_evidencia_prueba": 7
+    },
+    "nota": "elegidos con la mitad 'ajuste'; macro_f1_prueba es la otra mitad"
+  },
+  "cascada_usa_4b": 0.091,
+  "coherencia_simetrica_4b": 0.887,
+  "segundos_por_par": {
+    "small": 0.474,
+    "large": 1.309,
+    "checked": 2.377
+  }
+}

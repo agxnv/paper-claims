@@ -1,0 +1,32 @@
+grobid_url: http://localhost:8070      # vacío o caído -> parser de respaldo (PyMuPDF + regex)
+output_dir: processed                  # un subdirectorio por paper procesado (cache compartida)
+projects_dir: projects                 # un subdirectorio por proyecto: project.json, summary.json, summary.md
+log_file: logs/audit.log
+
+ollama_url: http://localhost:11434
+model: tev1:4b                         # Tev1, modelo de decisión local (Ollama >= 0.35): juez de relevancia y Analista
+
+rag:
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  reranker_model: ncbi/MedCPT-Cross-Encoder     # biomédico (búsquedas de PubMed); +13% nDCG@10 vs ms-marco-MiniLM
+  candidates: 60                       # pool tras RRF que va al cross-encoder
+  rrf_k: 60
+
+curator:
+  candidates: 30                       # frases propias por paper que pasan al juez de relevancia (tras el rerank)
+  candidates_ajenas: 20                # frases que citan a otros trabajos, por paper, que pasan al juez
+  min_yield: 3                         # autoevaluación: si quedan menos relevantes que esto, reformula la búsqueda
+  retry_candidates: 15                 # frases nuevas que juzga después de reformular
+  min_relevance: 0.9                   # p(relevante) de Tev1 para entrar al summary (con 0.5 entraba casi todo)
+  dedup: 0.9                           # coseno con una cita ya elegida -> redundante
+
+analyst:
+  min_sim: 0.5                         # solo se comparan citas de otros papers con coseno >= min_sim
+  max_pairs: 3                         # comparaciones por cita nueva
+  min_p: 0.5                           # probabilidad mínima para marcar coincide / contradice
+  evidence_k: 3                        # frases que el Curador le pasa al Analista cuando le pide evidencia
+  dialogue_zone: [0.6, 0.7]            # pide evidencia al Curador solo si la primera lectura ve relación con 0.6 <= p < 0.7
+
+security:
+  max_pdf_mb: 30
+  max_pages: 80

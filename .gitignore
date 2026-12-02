@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.env
+processed/*
+!processed/.gitkeep
+logs/*
+!logs/.gitkeep
+.cache/
+projects/*
+!projects/.gitkeep
+data/
+.Rhistory
+.DS_Store
+# contiene oraciones de ManConCorpus/PubMed (licencia no comercial): se regenera con make eval
+reports/eval/analyst_pairs.jsonl
+consulta_docentes.md
+# archivos de bloqueo de Word / PowerPoint
+~$*
+# capturas de la GUI: no se publican
+reports/figures/gui/
+# la presentación no se publica
+reports/presentacion.pptx

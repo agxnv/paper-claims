@@ -1,0 +1,8 @@
+services:
+  grobid:
+    image: lfoppiano/grobid:0.8.1
+    platform: linux/amd64        # en Apple Silicon corre con Rosetta (colima --vz-rosetta)
+    environment:
+      # bajo Rosetta Java no puede lanzar pdfalto con el mecanismo por defecto
+      JAVA_TOOL_OPTIONS: -Djdk.lang.Process.launchMechanism=vfork
+    ports: ["8070:8070"]

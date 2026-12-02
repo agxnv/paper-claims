@@ -1,0 +1,142 @@
+{
+  "modelos": {
+    "query": "ncbi/MedCPT-Query-Encoder",
+    "article": "ncbi/MedCPT-Article-Encoder",
+    "cross": "ncbi/MedCPT-Cross-Encoder"
+  },
+  "indexar_medcpt_s": 71.5,
+  "estricto": {
+    "MiniLM + rerank MS MARCO (actual)": {
+      "recall@5": 0.157,
+      "precision@5": 0.233,
+      "hit_rate@5": 0.625,
+      "recall@10": 0.271,
+      "precision@10": 0.208,
+      "hit_rate@10": 0.792,
+      "recall@20": 0.448,
+      "precision@20": 0.171,
+      "hit_rate@20": 0.917,
+      "ndcg@10": 0.295,
+      "mrr": 0.489
+    },
+    "MiniLM + rerank MedCPT": {
+      "recall@5": 0.179,
+      "precision@5": 0.25,
+      "hit_rate@5": 0.75,
+      "recall@10": 0.35,
+      "precision@10": 0.237,
+      "hit_rate@10": 0.917,
+      "recall@20": 0.481,
+      "precision@20": 0.185,
+      "hit_rate@20": 0.917,
+      "ndcg@10": 0.333,
+      "mrr": 0.507
+    },
+    "MedCPT + rerank MS MARCO": {
+      "recall@5": 0.16,
+      "precision@5": 0.242,
+      "hit_rate@5": 0.625,
+      "recall@10": 0.278,
+      "precision@10": 0.217,
+      "hit_rate@10": 0.833,
+      "recall@20": 0.436,
+      "precision@20": 0.171,
+      "hit_rate@20": 0.917,
+      "ndcg@10": 0.3,
+      "mrr": 0.489
+    },
+    "MedCPT + rerank MedCPT": {
+      "recall@5": 0.167,
+      "precision@5": 0.25,
+      "hit_rate@5": 0.75,
+      "recall@10": 0.375,
+      "precision@10": 0.263,
+      "hit_rate@10": 1.0,
+      "recall@20": 0.489,
+      "precision@20": 0.192,
+      "hit_rate@20": 1.0,
+      "ndcg@10": 0.351,
+      "mrr": 0.518
+    },
+    "MedCPT denso solo": {
+      "recall@5": 0.121,
+      "precision@5": 0.167,
+      "hit_rate@5": 0.583,
+      "recall@10": 0.195,
+      "precision@10": 0.158,
+      "hit_rate@10": 0.833,
+      "recall@20": 0.37,
+      "precision@20": 0.158,
+      "hit_rate@20": 0.917,
+      "ndcg@10": 0.207,
+      "mrr": 0.42
+    }
+  },
+  "permisivo": {
+    "MiniLM + rerank MS MARCO (actual)": {
+      "recall@5": 0.047,
+      "precision@5": 0.8,
+      "hit_rate@5": 1.0,
+      "recall@10": 0.089,
+      "precision@10": 0.75,
+      "hit_rate@10": 1.0,
+      "recall@20": 0.166,
+      "precision@20": 0.696,
+      "hit_rate@20": 1.0,
+      "ndcg@10": 0.771,
+      "mrr": 0.925
+    },
+    "MiniLM + rerank MedCPT": {
+      "recall@5": 0.054,
+      "precision@5": 0.867,
+      "hit_rate@5": 1.0,
+      "recall@10": 0.102,
+      "precision@10": 0.833,
+      "hit_rate@10": 1.0,
+      "recall@20": 0.185,
+      "precision@20": 0.767,
+      "hit_rate@20": 1.0,
+      "ndcg@10": 0.843,
+      "mrr": 0.931
+    },
+    "MedCPT + rerank MS MARCO": {
+      "recall@5": 0.048,
+      "precision@5": 0.808,
+      "hit_rate@5": 1.0,
+      "recall@10": 0.094,
+      "precision@10": 0.779,
+      "hit_rate@10": 1.0,
+      "recall@20": 0.168,
+      "precision@20": 0.713,
+      "hit_rate@20": 1.0,
+      "ndcg@10": 0.793,
+      "mrr": 0.927
+    },
+    "MedCPT + rerank MedCPT": {
+      "recall@5": 0.053,
+      "precision@5": 0.858,
+      "hit_rate@5": 1.0,
+      "recall@10": 0.103,
+      "precision@10": 0.833,
+      "hit_rate@10": 1.0,
+      "recall@20": 0.179,
+      "precision@20": 0.758,
+      "hit_rate@20": 1.0,
+      "ndcg@10": 0.843,
+      "mrr": 0.931
+    },
+    "MedCPT denso solo": {
+      "recall@5": 0.042,
+      "precision@5": 0.75,
+      "hit_rate@5": 1.0,
+      "recall@10": 0.081,
+      "precision@10": 0.729,
+      "hit_rate@10": 1.0,
+      "recall@20": 0.154,
+      "precision@20": 0.704,
+      "hit_rate@20": 1.0,
+      "ndcg@10": 0.752,
+      "mrr": 0.924
+    }
+  }
+}

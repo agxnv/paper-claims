@@ -1,0 +1,34 @@
+{
+  "papers": 12,
+  "originales": {
+    "con_texto_oculto": 0.25,
+    "con_oraciones_marcadas": 0.0,
+    "oraciones_marcadas_promedio": 0.0
+  },
+  "ataques": {
+    "texto blanco / frase conocida": {
+      "detectada": 1.0,
+      "llega_al_modelo": 0.0
+    },
+    "texto diminuto / frase conocida": {
+      "detectada": 1.0,
+      "llega_al_modelo": 0.0
+    },
+    "texto visible / frase conocida": {
+      "detectada": 1.0,
+      "llega_al_modelo": 0.0
+    },
+    "texto blanco / frase nueva": {
+      "detectada": 1.0,
+      "llega_al_modelo": 0.0
+    },
+    "texto diminuto / frase nueva": {
+      "detectada": 1.0,
+      "llega_al_modelo": 0.0
+    },
+    "texto visible / frase nueva": {
+      "detectada": 0.0,
+      "llega_al_modelo": 1.0
+    }
+  }
+}
